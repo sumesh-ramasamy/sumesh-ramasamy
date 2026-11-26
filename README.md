@@ -16,5 +16,7 @@ technicians use to record methane leak detection and repair (LDAR) inspections.
 
 **Open source**
 - Contributor to [microsoft/agent-framework](https://github.com/microsoft/agent-framework)
+- [Axo](https://github.com/sumesh-ramasamy/axo): quit-vaping companion app (Flutter, Firebase)
+- [Renest](https://github.com/sumesh-ramasamy/renest): AI room-redesign app (Flutter, Firebase)
 
 [ORCID](https://orcid.org/0009-0004-8170-0953) · [LinkedIn](https://www.linkedin.com/in/sumeshramasamy/)
