@@ -12,7 +12,7 @@ technicians use to record methane leak detection and repair (LDAR) inspections.
 **Peer review**
 - Reviewer for IEEE Access and JMIR journals:
   [verified record on Web of Science](https://www.webofscience.com/wos/author/record/QKZ-1924-2026)
-- Reviewer, Journal of Open Source Software
+- Registered reviewer, Journal of Open Source Software
 
 **Open source**
 - Contributor to [microsoft/agent-framework](https://github.com/microsoft/agent-framework)
