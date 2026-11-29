@@ -15,8 +15,12 @@ technicians use to record methane leak detection and repair (LDAR) inspections.
 - Registered reviewer, Journal of Open Source Software
 
 **Open source**
+- [ratersheet](https://github.com/sumesh-ramasamy/ratersheet): blinded, balanced rating sheets for
+  human evaluation of AI-generated text (Python, on PyPI).
+  [doi:10.5281/zenodo.24662844](https://doi.org/10.5281/zenodo.24662844)
 - Contributor to [microsoft/agent-framework](https://github.com/microsoft/agent-framework)
 - [Axo](https://github.com/sumesh-ramasamy/axo): quit-vaping companion app (Flutter, Firebase)
 - [Renest](https://github.com/sumesh-ramasamy/renest): AI room-redesign app (Flutter, Firebase)
 
 [ORCID](https://orcid.org/0009-0004-8170-0953) · [LinkedIn](https://www.linkedin.com/in/sumeshramasamy/)
+
